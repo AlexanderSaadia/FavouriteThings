@@ -6,17 +6,22 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		736551C42F9BF91100869F7B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 736551C02F9BF91100869F7B /* Assets.xcassets */; };
+		736551C52F9BF91100869F7B /* ThingsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 736551C12F9BF91100869F7B /* ThingsListView.swift */; };
+		736551C62F9BF91100869F7B /* FavouriteThingsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 736551C22F9BF91100869F7B /* FavouriteThingsApp.swift */; };
+		736551CA2F9BF97700869F7B /* FavoriteThings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 736551C92F9BF97700869F7B /* FavoriteThings.swift */; };
+		736551CC2F9BFC8D00869F7B /* SingleThingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 736551CB2F9BFC8D00869F7B /* SingleThingView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		736551B22F9BF90A00869F7B /* FavouriteThings.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FavouriteThings.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		736551C02F9BF91100869F7B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		736551C12F9BF91100869F7B /* ThingsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThingsListView.swift; sourceTree = "<group>"; };
+		736551C22F9BF91100869F7B /* FavouriteThingsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavouriteThingsApp.swift; sourceTree = "<group>"; };
+		736551C92F9BF97700869F7B /* FavoriteThings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoriteThings.swift; sourceTree = "<group>"; };
+		736551CB2F9BFC8D00869F7B /* SingleThingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SingleThingView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		736551B42F9BF90A00869F7B /* FavouriteThings */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = FavouriteThings;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		736551AF2F9BF90A00869F7B /* Frameworks */ = {
@@ -32,7 +37,7 @@
 		736551A92F9BF90A00869F7B = {
 			isa = PBXGroup;
 			children = (
-				736551B42F9BF90A00869F7B /* FavouriteThings */,
+				736551C32F9BF91100869F7B /* FavouriteThings */,
 				736551B32F9BF90A00869F7B /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +48,34 @@
 				736551B22F9BF90A00869F7B /* FavouriteThings.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		736551C32F9BF91100869F7B /* FavouriteThings */ = {
+			isa = PBXGroup;
+			children = (
+				736551C22F9BF91100869F7B /* FavouriteThingsApp.swift */,
+				736551C82F9BF96600869F7B /* Model */,
+				736551C72F9BF91500869F7B /* Views */,
+				736551C02F9BF91100869F7B /* Assets.xcassets */,
+			);
+			path = FavouriteThings;
+			sourceTree = "<group>";
+		};
+		736551C72F9BF91500869F7B /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				736551C12F9BF91100869F7B /* ThingsListView.swift */,
+				736551CB2F9BFC8D00869F7B /* SingleThingView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		736551C82F9BF96600869F7B /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				736551C92F9BF97700869F7B /* FavoriteThings.swift */,
+			);
+			path = Model;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -59,9 +92,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				736551B42F9BF90A00869F7B /* FavouriteThings */,
 			);
 			name = FavouriteThings;
 			packageProductDependencies = (
@@ -109,6 +139,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				736551C42F9BF91100869F7B /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +150,10 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				736551CA2F9BF97700869F7B /* FavoriteThings.swift in Sources */,
+				736551C52F9BF91100869F7B /* ThingsListView.swift in Sources */,
+				736551C62F9BF91100869F7B /* FavouriteThingsApp.swift in Sources */,
+				736551CC2F9BFC8D00869F7B /* SingleThingView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
